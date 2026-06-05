@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocuDoctor — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; max-width: 680px; margin: 0 auto; padding: 2rem 1rem; color: #000; line-height: 1.7; background: #f2f2f7; }
+    h1 { font-weight: 700; letter-spacing: -0.02em; }
+    h2 { margin-top: 2rem; font-weight: 600; }
+    a { color: #007aff; }
+    .date { color: #8e8e93; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="date">Last updated: May 31, 2026</p>
+
+  <h2>What DocuDoctor Is</h2>
+  <p>DocuDoctor is a personal health tracking app that helps you document how you feel and generate summaries to share with your doctor. It is not a medical device, not HIPAA-covered, and does not provide medical advice.</p>
+
+  <h2>What Data We Collect</h2>
+  <ul>
+    <li><strong>Account info:</strong> Your email address for authentication. Your password is encrypted by our auth provider (Supabase) and is never stored in plain text or accessible to us.</li>
+    <li><strong>Health tracking data:</strong> Symptoms, severity ratings, notes, and daily log entries you choose to enter. This data is stored locally on your device. It is transmitted to our AI provider in the following situations:
+      <ul>
+        <li>When you use the Vita check-in chat (your conversation and health context are sent to generate responses)</li>
+        <li>When you type free-text notes (sent for symptom parsing and tagging)</li>
+        <li>When you generate an AI-powered summary or doctor report</li>
+      </ul>
+      In all cases, health data is sent for processing only and is not permanently stored by our AI provider.
+    </li>
+    <li><strong>Analytics events:</strong> Usage data including which features you use, check-in completion, and membership status. This data is linked to your user ID and also captures your IP address and browser user agent. We do not sell this data or use it for advertising.</li>
+    <li><strong>Disclaimer acknowledgment:</strong> Your user ID, a timestamp, device identifier (anonymous UUID), IP address, and browser user agent when you acknowledge our medical disclaimer. This is retained as a legal audit record to verify that you agreed to our terms.</li>
+  </ul>
+
+  <h2>AI Provider</h2>
+  <p>DocuDoctor uses third-party AI services (currently Google Gemini via a managed gateway) to power the Vita check-in, symptom parsing, and report summaries. When you use these features, relevant health data from your current session is sent to the AI provider for processing. We do not send your full history — only the data needed for that specific interaction. The AI provider does not retain your data after processing the request.</p>
+  <p><strong>AI accuracy:</strong> AI-generated content (summaries, parsed symptoms, Vita responses) may be inaccurate, incomplete, or misleading. Always verify AI-generated information with a qualified healthcare professional. We do not guarantee the accuracy of any AI output.</p>
+
+  <h2>What We Don't Collect</h2>
+  <ul>
+    <li>We do not collect your location.</li>
+    <li>We do not access your contacts, camera, or microphone.</li>
+    <li>We do not sell your data to third parties.</li>
+    <li>We do not use your health data for advertising or AI model training.</li>
+  </ul>
+
+  <h2>Where Your Data Lives</h2>
+  <p>Your daily health logs are stored locally on your device (in browser/app local storage). Account authentication is managed by Supabase (hosted on AWS in the US). Analytics events and disclaimer acknowledgments are stored in our Supabase database.</p>
+
+  <h2>No Monitoring or Intervention</h2>
+  <p>We do not monitor, review, or have access to the health data you log. Your entries remain on your device and are not visible to DocuDoctor or its team. We cannot and do not intervene based on anything you record — including expressions of distress, depression, or crisis. We are not a healthcare provider and have no duty to act on information logged in the app. If you are experiencing a medical emergency or mental health crisis, contact emergency services (911) or a crisis helpline (988 Suicide & Crisis Lifeline) directly.</p>
+
+  <h2>Data Sharing</h2>
+  <p>We never share your personal health data with anyone. The only time your data leaves your device is:</p>
+  <ul>
+    <li>When you interact with AI-powered features (Vita chat, symptom parsing, summaries) — sent to our AI provider for processing, not permanently stored.</li>
+    <li>When you copy or print a report — that's your action, going to your clipboard or printer.</li>
+    <li>Analytics events sent to our database (no raw health data included — only feature usage patterns).</li>
+  </ul>
+
+  <h2>Your Rights</h2>
+  <ul>
+    <li><strong>Delete your data:</strong> Clear all local data from Settings, or delete your account by emailing us.</li>
+    <li><strong>Export your data:</strong> Use the report feature to export your health summaries.</li>
+    <li><strong>Opt out of analytics:</strong> Contact us and we'll disable tracking for your account.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>DocuDoctor is not intended for use by children under 13. We do not knowingly collect data from children.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. If we make significant changes, you will be asked to re-acknowledge the disclaimer before continuing to use the app.</p>
+
+  <h2>Related Documents</h2>
+  <p>Please also review our <a href="terms.html">Terms of Service</a> which govern your use of DocuDoctor.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email us at <a href="mailto:docudoctor@outlook.com">docudoctor@outlook.com</a>.</p>
+</body>
+</html>
